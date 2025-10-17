@@ -53,7 +53,7 @@ class NumberGuesser:
 
         if guess == self.secret_number:
             return True, "🎉 Congratulations! You guessed it!"
-        elif self.attempts >= self.max_number:
+        elif self.attempts >= self.max_attempts:
             return False, f"💀 Game Over! The number was {self.secret_number}"
         elif guess < self.secret_number:
             return False, "📈 Too low! Try a higher number."
